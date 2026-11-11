@@ -94,6 +94,8 @@ Patient replies:
 
 **Why start here:** No API needed. CSV export from any billing software. WhatsApp Business API is the only integration required. This can be live in weeks, not months.
 
+**Regulatory flag (2026-08):** charging a percentage of patient gap payments collected likely makes this company a "debt collector" under the Debt Collectors Act 114 of 1998 — no friendly-reminder carve-out exists in the statute, and third-party medical-debt-recovery agencies in SA are required to register with the Council for Debt Collectors. Resolve this with a lawyer before pricing this solution as a % of collections. Two paths: register with the CFDC, or price this specific solution as a flat SaaS/messaging fee instead of a % of amounts collected. See `06_validation.md` for detail. This risk does not apply to rejection follow-up against medical schemes (Solution 1) — only to patient-side gap collection.
+
 ---
 
 ## Solution 4 — Reconciliation Assistance

@@ -103,15 +103,19 @@ For outstanding patient accounts:
 
 ## The Medical Aids and How They Differ
 
-| Medical Aid | Market Share | Key Notes |
+**Updated 2026-08 — see `08_verification_2026-08.md` for full sourcing.** The table below was corrected against the CMS 2024/25 Annual Report; the original figures materially understated GEMS.
+
+| Medical Scheme | Market Share (by beneficiaries, 2024/25) | Key Notes |
 |-------------|-------------|-----------|
-| **Discovery Health** | ~30% of SA market | Most complex rules, highest tariffs, fastest processing |
-| **Momentum Health** | ~10% | Multiple plans with different benefit structures |
-| **Bonitas** | ~8% | Strong in public sector, complex plan variations |
-| **GEMS** | ~7% | Government Employees Medical Scheme, stable but slow |
-| **Medihelp** | ~5% | Smaller, fewer plan complexities |
-| **Bestmed** | ~4% | Known for good service levels |
-| **Other schemes** | ~36% | 20+ smaller schemes, each with own rules |
+| **Discovery Health Medical Scheme** | ~33% | Still #1, most complex rules, highest tariffs, fastest processing |
+| **GEMS** | ~21% | Government Employees Medical Scheme — now the clear #2 scheme by size (up from ~1.5% in 2006), largest restricted scheme, own workflow quirks |
+| **Bonitas** | ~8% (729,904 beneficiaries) | Migrating administrators from Medscheme to **Momentum Health, effective June 2026** — a live ~750,000-member transition |
+| **Momentum Health** (as a scheme) | ~3% (296,119 beneficiaries) | Distinct from "Momentum Health" the *administrator* — as administrator (post-Bonitas migration) it becomes the clear #2 administrator behind Discovery |
+| **Medihelp** | ~2% (198,501 beneficiaries) | Smaller than previously assumed |
+| **Bestmed** | ~2.5% (228,968 beneficiaries) | Known for good service levels |
+| **Remaining ~60 schemes** | ~20% combined | Industry has 70 registered schemes total (down from 131 in 2005); top 10 schemes hold ~80% of total membership |
+
+Note: market-share figures for schemes and for *administrators* (Discovery Health, Momentum Health, Medscheme) are commonly conflated in casual sources — a scheme and its administrator are legally distinct. As of 2026, Discovery and Medscheme are roughly tied at the top of the administrator market (~32% each), with Momentum Health rising to ~30% once the Bonitas migration completes.
 
 A busy GP practice deals with all of them simultaneously. Each has its own:
 - Submission portal or EDI channel
@@ -148,13 +152,14 @@ One hospital admission can require multiple pre-auths across different departmen
 
 ## Tariff Negotiations and the Gap
 
-Medical aids do not pay the full fee the doctor charges. They pay according to their tariff schedule — typically a percentage of the NHRPL (National Health Reference Price List).
+**Correction (2026-08):** There is no longer a national reference price list. The NHRPL (National Health Reference Price List) was invalidated by a 2010 High Court ruling on procedural grounds and was never re-established. Any reference to "% of NHRPL" in older material is outdated.
 
-- Discovery might pay 200% of NHRPL
-- Bonitas might pay 100% of NHRPL
-- A hospital plan might pay only 80% of NHRPL
+Medical aids do not pay the full fee the doctor charges. Each scheme now sets and publishes **its own scheme-specific tariff schedule** — there is no shared national benchmark. This arguably makes the gap *harder* to predict than when NHRPL existed, since a practice must track each scheme's own opaque rate rather than one common reference point.
 
-The doctor charges their own rate (usually higher). The difference — called the **gap** — is billed to the patient.
+- Discovery's tariffs, Bonitas's tariffs, a hospital plan's tariffs — all independently set, all different
+- The doctor charges their own rate (usually higher than any scheme's tariff)
+
+The difference between what the doctor charges and what the scheme pays — still called the **gap** — is billed to the patient. This "gap cover" shortfall is significant enough that it supports its own separate gap-cover insurance sub-industry in South Africa.
 
 Gap billing creates a second collections cycle on top of the medical aid collections cycle. Two sets of accounts to manage, two sets of follow-ups, two sets of outstanding balances.
 

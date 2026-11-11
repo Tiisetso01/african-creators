@@ -38,13 +38,13 @@ Doctors talk to each other. Win one GP in a medical centre and you get introduce
 ### Why This Is Hard
 
 **Regulation is heavy.**
-The Council for Medical Schemes (CMS), HPCSA, and POPIA all apply here. Medical data is the most sensitive category of personal information. One data breach destroys the business. Compliance is not optional.
+The Council for Medical Schemes (CMS), HPCSA, and POPIA all apply here. Medical data is the most sensitive category of personal information. One data breach destroys the business. Compliance is not optional. **Update (2026-08): the Debt Collectors Act is a real, previously-unflagged structural risk.** Charging a percentage of patient gap payments collected likely requires registration as a debt collector — this must be resolved with a lawyer before the patient-collections piece is sold on a contingency basis. See `06_validation.md` for detail.
 
 **Trust barrier is the highest you will ever face.**
 You are asking a doctor to let you touch their billing — their revenue — and their patient data. That trust takes time to build. You cannot shortcut it with a good email.
 
 **The entrenched players are moving.**
-GoodX and Healthbridge are not standing still. They are adding automation features. If they solve rejection follow-up natively, the opportunity narrows.
+GoodX and Healthbridge are not standing still. They are adding automation features. If they solve rejection follow-up natively, the opportunity narrows. **Update (2026-08): this is no longer hypothetical.** Healthbridge shipped an agentic-AI + WhatsApp feature in July 2026 ("Practice Agent") that autonomously messages patients about missed care, with doctor sign-off. It's scoped to clinical outreach today, not billing — but Healthbridge already owns the patient data, the WhatsApp channel, and the exact tech stack this business needs. See `06_validation.md` and `08_verification_2026-08.md` for detail.
 
 **Medical aid integrations are not easy.**
 Discovery, Momentum, Bonitas, GEMS — each has its own portal, its own API (if any), its own rules. Building reliable integrations with all of them is months of work and ongoing maintenance.

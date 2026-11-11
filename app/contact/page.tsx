@@ -63,7 +63,7 @@ export default function ContactPage() {
               {/* Contact tiles */}
               <StaggerGroup className="grid sm:grid-cols-2 gap-8">
                 {[
-                  { icon: Mail, label: "Email Inquiry", value: "hello@africancreators.co.za" },
+                  { icon: Mail, label: "Email Inquiry", value: "tiisetso@africancreators.co.za" },
                   { icon: Phone, label: "Direct Line", value: "076 354 0378" },
                   { icon: MapPin, label: "Studio", value: "Cape Town · Remote" },
                   { icon: Clock, label: "Efficiency Hours", value: "08:00 — 17:00 CAT" },

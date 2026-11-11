@@ -22,9 +22,10 @@ Every assumption about "connecting to their system" needs to be verified before 
 - **Public API:** None
 - **Developer portal:** None
 - **Integration docs:** None publicly available
-- **What it has:** Built-in integrations with SwitchOn (their own claims switch), RecoMed (telehealth), and Engage Mx (patient engagement) — all proprietary partnerships
+- **What it has:** Built-in integrations with SwitchOn (their own claims switch) and Engage Mx (patient engagement) — proprietary. Also integrates with **RecoMed** for online booking — **correction (2026-08): RecoMed is an independently-owned company (Cape Town, founded 2013), not an Altron product** — it partners with multiple PMS vendors including both Elixir-Live and GoodX. Altron's own in-house telehealth product is separately branded **"TeleHealth"**.
 - **How to integrate:** Contact Altron HealthTech directly. As the parent company of SwitchOn, any integration conversation goes through them.
 - **What we can use now:** Data exports from Elixir-Live (CSV/Excel)
+- **Note (2026-08):** "Medemass" (sometimes referenced as a separate SA PMS) has been rebranded **"ME+"** and fully absorbed into the Altron HealthTech stack alongside MediSwitch/SwitchOn — treat it as the same vendor family, not an independent competitor.
 
 ### Healthbridge
 - **Public API:** None
@@ -83,7 +84,7 @@ This is where claims actually flow. Not directly to medical aids — through a s
   - Remittance advice retrieval
 - **Developer access:** Yes — but only through formal vendor accreditation
 - **Accreditation process:** Apply as a PMS vendor → receive integration pack → build against their XML spec → test in their dedicated vendor testing environment (available 24/7) → go live after sign-off
-- **Timeline:** Months, not weeks
+- **Timeline:** Assumed to be "months, not weeks" based on the process described — **unverified (2026-08): MediKredit's vendor page is Cloudflare-blocked from automated access and no published timeline was found.** Treat as a planning assumption to confirm directly with MediKredit, not a sourced fact.
 - **Contact:** medikredit.co.za/clients/practice-management-software-vendors/
 - **Why this matters:** This is the only way to programmatically submit claims and receive remittance data in SA. Everything else is manual.
 
@@ -161,6 +162,8 @@ This is the only genuinely developer-accessible API found in the entire SA medic
 | MediKredit | medikredit.co.za/clients/practice-management-software-vendors/ | Switch accreditation — start conversations early even if building later |
 | Altron HealthTech | healthtech.altron.com | SwitchOn accreditation + Elixir partnership |
 | GoodX | help@goodx.co.za | Data export format documentation, potential partnership |
+
+**Other PMS vendors found in 2026-08 verification, not covered above:** **Practice Perfect** (now owned by CompuGroup Medical, a large European health-IT group, with a separate billing product **CGM MEDEDI**) and **PracSoft**/**Solumed** (surfaced in SA market listicles, API status not independently checked). Worth a look given CGM's scale — not assessed in the original research.
 
 ---
 
