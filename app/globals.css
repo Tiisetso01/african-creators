@@ -1,35 +1,35 @@
 @import "tailwindcss";
 
 :root {
-  /* Premium Obsidian & Bronze-Gold Palette */
+  /* High-Contrast Obsidian & Bronze-Gold Palette */
   --background: #050505;
   --foreground: #FDFCF0;
-  
-  --card: #0F0F0F;
+
+  --card: #111111;
   --card-foreground: #FDFCF0;
-  
-  --popover: #0F0F0F;
+
+  --popover: #111111;
   --popover-foreground: #FDFCF0;
-  
+
   --primary: #C5A059;
   --primary-foreground: #000000;
-  
+
   --secondary: #1A1A1A;
   --secondary-foreground: #FDFCF0;
-  
+
   --muted: #1A1A1A;
-  --muted-foreground: #D4D4CE;
-  
+  --muted-foreground: #E6E4DC;
+
   --accent: #E5B25D;
   --accent-foreground: #000000;
-  
-  --destructive: #420F0F;
+
+  --destructive: #7F231C;
   --destructive-foreground: #FDFCF0;
-  
-  --border: #222222;
-  --input: #222222;
+
+  --border: #2A2A28;
+  --input: #333330;
   --ring: #C5A059;
-  
+
   --radius: 0.75rem;
 }
 
@@ -53,14 +53,14 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  
+
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 
   --font-sans: var(--font-outfit), sans-serif;
-  --font-serif: var(--font-playfair), serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
 }
 
 @layer base {
@@ -71,13 +71,14 @@
     background-color: var(--color-background);
     color-scheme: dark;
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
   }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
-    letter-spacing: -0.01em;
   }
   ::selection {
     background-color: color-mix(in oklab, var(--primary) 35%, transparent);
@@ -85,32 +86,8 @@
   }
 }
 
-/* Premium Utilities */
 @utility text-glow-primary {
   text-shadow: 0 0 24px color-mix(in oklab, var(--primary) 60%, transparent);
-}
-
-@utility glass-panel {
-  background: color-mix(in oklab, var(--card) 65%, transparent);
-  backdrop-filter: blur(14px) saturate(140%);
-  border: 1px solid color-mix(in oklab, var(--foreground) 6%, transparent);
-}
-
-@utility glow-border {
-  box-shadow:
-    0 0 0 1px color-mix(in oklab, var(--primary) 20%, transparent),
-    0 0 40px -8px color-mix(in oklab, var(--primary) 25%, transparent);
-}
-
-@utility btn-primary-glow {
-  background: var(--primary);
-  color: var(--primary-foreground);
-  transition: box-shadow 0.3s ease, transform 0.3s ease;
-  box-shadow: 0 0 0 0 color-mix(in oklab, var(--primary) 50%, transparent);
-  &:hover {
-    box-shadow: 0 0 40px 0 color-mix(in oklab, var(--primary) 70%, transparent);
-    transform: translateY(-1px);
-  }
 }
 
 @utility grid-bg {
@@ -120,80 +97,13 @@
   background-size: 56px 56px;
 }
 
-/* Custom Keyframe Animations */
 @keyframes node-pulse {
   0%, 100% { opacity: 0.35; transform: scale(1); }
   50% { opacity: 0.9; transform: scale(1.18); }
 }
 
-@keyframes data-flow {
-  0% { stroke-dashoffset: 200; }
-  100% { stroke-dashoffset: 0; }
-}
-
-@keyframes scan-line {
-  0% { transform: translateY(-100%); }
-  100% { transform: translateY(1000%); }
-}
-
-/* Scroll Energy Rail */
-.scroll-energy-rail {
-  position: absolute;
-  top: -24vh;
-  width: 1px;
-  height: 150vh;
-  background: linear-gradient(
-    to bottom,
-    transparent,
-    color-mix(in oklab, var(--primary) 22%, transparent),
-    transparent
-  );
-  box-shadow: 0 0 34px color-mix(in oklab, var(--primary) 40%, transparent);
-}
-
-.scroll-energy-rail::before,
-.scroll-energy-rail::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  width: 10px;
-  height: 10px;
-  border-radius: 999px;
-  background: var(--primary);
-  box-shadow: 0 0 28px color-mix(in oklab, var(--primary) 85%, transparent);
-  transform: translateX(-50%);
-}
-.scroll-energy-rail::before { top: 18%; }
-.scroll-energy-rail::after { top: 68%; }
-
 @media (prefers-reduced-motion: reduce) {
-  * {
+  html {
     scroll-behavior: auto !important;
   }
-  .scroll-energy-rail {
-    display: none;
-  }
-}
-
-/* Original Legacy compatibility rules */
-.glass {
-  background: rgba(15, 15, 15, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(197, 160, 89, 0.1);
-}
-
-.bg-grain {
-  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
-  filter: contrast(150%) brightness(1000%);
-  opacity: 0.03;
-  pointer-events: none;
-}
-
-.bg-mesh {
-  background: radial-gradient(at 0% 0%, rgba(197, 160, 89, 0.05) 0px, transparent 50%),
-    radial-gradient(at 100% 0%, rgba(197, 160, 89, 0.03) 0px, transparent 50%),
-    radial-gradient(at 100% 100%, rgba(197, 160, 89, 0.05) 0px, transparent 50%),
-    radial-gradient(at 0% 100%, rgba(197, 160, 89, 0.03) 0px, transparent 50%);
-  background-size: 200% 200%;
 }
