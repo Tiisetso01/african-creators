@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 1080px;
+    height: 1920px;
+    background-color: #080808;
+    color: #F5F3ED;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 240px 90px 140px 90px;
+  }
+
+  body::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 14px;
+    background-color: #B88E4F;
+  }
+
+  .tag {
+    font-size: 26px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #B88E4F;
+    font-weight: 600;
+    margin-bottom: 50px;
+  }
+
+  .content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  h1.hero-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 74px;
+    line-height: 1.22;
+    font-weight: 500;
+    color: #C59A58;
+    margin-bottom: 44px;
+    letter-spacing: -0.01em;
+  }
+
+  .bullet-list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .bullet-item {
+    font-size: 44px;
+    line-height: 1.4;
+    color: #E2DDD0;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .diamond-bullet {
+    width: 18px;
+    height: 18px;
+    background-color: #C59A58;
+    transform: rotate(45deg);
+    flex-shrink: 0;
+    box-shadow: 0 0 12px rgba(197, 154, 88, 0.45);
+  }
+
+  .footer-divider {
+    width: 100%;
+    height: 1px;
+    background: #232220;
+    margin-bottom: 44px;
+  }
+
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand {
+    font-size: 26px;
+    letter-spacing: 0.16em;
+    font-weight: 600;
+    color: #C59A58;
+    text-transform: uppercase;
+  }
+
+  .domain {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    color: #C59A58;
+    letter-spacing: 0.02em;
+  }
+</style>
+</head>
+<body>
+  <div class="content-area">
+    <div class="tag">OUR EXPERTISE</div>
+    <h1 class="hero-title">
+      Stop relying on memory. Start automating.
+    </h1>
+
+    <div class="bullet-list">
+      <div class="bullet-item">
+        <div class="diamond-bullet"></div>
+        <span>Client Messaging & Web Automation</span>
+      </div>
+      <div class="bullet-item">
+        <div class="diamond-bullet"></div>
+        <span>Customer CRM & Management Systems</span>
+      </div>
+      <div class="bullet-item">
+        <div class="diamond-bullet"></div>
+        <span>Accounting & Bookkeeping Integrations</span>
+      </div>
+      <div class="bullet-item">
+        <div class="diamond-bullet"></div>
+        <span>Automated Invoicing & Instant Quoting</span>
+      </div>
+      <div class="bullet-item">
+        <div class="diamond-bullet"></div>
+        <span>Team Scheduling & Field Dispatch</span>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="footer-divider"></div>
+    <div class="footer">
+      <span class="brand">AFRICAN CREATORS</span>
+      <span class="domain">africancreators.co.za</span>
+    </div>
+  </div>
+</body>
+</html>

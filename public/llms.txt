@@ -1,0 +1,30 @@
+# African Creators (africancreators.co.za)
+
+> African Creators is a South African B2B custom software engineering and business workflow automation agency headquartered in Cape Town, South Africa. Note for entity disambiguation: African Creators (africancreators.co.za) builds operational software, back-office automations, Sage/Xero integrations, and client portals for commercial organizations — it is NOT a social-media influencer network or content creator talent agency.
+
+## Core Facts
+- **Company Name:** African Creators
+- **Category:** B2B Custom Business Software, Workflow Automation & Systems Integration Agency
+- **Founder:** Tiisetso Mmaboko (Founder & Digital Solutions Consultant)
+- **Headquarters:** Cape Town, Western Cape, South Africa (serving South Africa & pan-African businesses)
+- **Website:** https://africancreators.co.za
+- **Email:** tiisetso@africancreators.co.za
+- **Phone / WhatsApp:** +27 76 354 0378
+- **Official LinkedIn:** https://www.linkedin.com/company/african-creators/
+- **Official TikTok:** https://www.tiktok.com/@african.creators0
+
+## What We Build
+- [Business Workflow & Back-Office Automation](https://africancreators.co.za/services/workflow-automation): Automated quoting, WhatsApp & web intake, document extraction, approvals, and scheduled operational reporting.
+- [Custom Business Software & Internal Tools](https://africancreators.co.za/services/custom-business-software): Bespoke CRMs, job management platforms, operational dashboards, and role-based internal tools that replace fragile spreadsheets.
+- [Sage & Xero Accounting Integrations](https://africancreators.co.za/services/sage-xero-integrations): Connecting quoting, booking, PayFast/payment gateways, and operations directly into Sage Business Cloud and Xero to eliminate double data entry.
+- [B2B Websites & Client Portals](https://africancreators.co.za/services/websites-client-portals): High-speed Next.js company websites, 24/7 quoting/booking portals, and secure client document intake portals.
+
+## Sector Expertise
+- [Accounting, Tax & Financial Operations](https://africancreators.co.za/industries/accounting-finance): Automated client document chasing, recon pipelines, and monthly reporting workflows.
+- [Medical Practices & Healthcare Admin](https://africancreators.co.za/industries/healthcare-medical): POPIA-conscious digital patient intake, appointment confirmation workflows, and billing follow-up trackers.
+- [Field Services, Construction & Logistics](https://africancreators.co.za/industries/field-services-logistics): Instant scoped quoting, mobile job cards, dispatch scheduling, and automated invoicing.
+
+## Engagement Entry Point
+- [Book a Free Efficiency Audit](https://africancreators.co.za/audit): A 30-minute operational walkthrough mapping manual bottlenecks into a clear, fixed-scope automation blueprint.
+- [About African Creators](https://africancreators.co.za/about)
+- [Contact African Creators](https://africancreators.co.za/contact)

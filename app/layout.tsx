@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { buildOrganizationJsonLd, SITE_URL } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,27 +27,35 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://africancreators.co.za"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "African Creators | Custom Software, Workflow Automation & Websites",
-    template: "%s | African Creators",
+    default:
+      "African Creators | Business Systems, Custom Software & Workflow Automation (South Africa)",
+    template: "%s | African Creators — Business Systems & Software",
   },
   description:
-    "We build custom business software, automated workflows, and websites tailored around how your organization operates — turning hours of manual work into minutes.",
+    "South African B2B software & workflow automation agency in Cape Town. We build custom business software, Sage & Xero integrations, WhatsApp quoting automations, and client portals.",
+  applicationName: "African Creators",
+  category: "Business Software & Workflow Automation",
   keywords: [
     "African Creators",
+    "African Creators South Africa",
+    "African Creators systems",
+    "African Creators software",
+    "business workflow automation South Africa",
     "custom business software South Africa",
-    "workflow automation",
-    "back-office automation",
-    "business systems South Africa",
-    "company websites and client portals",
+    "custom software development Cape Town",
+    "back-office automation South Africa",
+    "Sage integration South Africa",
+    "Xero integration South Africa",
+    "WhatsApp quoting and invoicing automation",
+    "business systems agency South Africa",
+    "client portal development South Africa",
+    "business efficiency audit South Africa",
   ],
-  authors: [{ name: "African Creators", url: "https://africancreators.co.za" }],
+  authors: [{ name: "African Creators", url: SITE_URL }],
   creator: "African Creators",
   publisher: "African Creators",
-  alternates: {
-    canonical: "/",
-  },
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png" },
@@ -58,30 +67,39 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_ZA",
-    url: "https://africancreators.co.za",
-    title: "African Creators | Custom Software, Workflow Automation & Websites",
+    url: SITE_URL,
+    title:
+      "African Creators | Business Systems, Custom Software & Workflow Automation",
     description:
-      "We build custom business software, automated workflows, and websites tailored around how your organization operates.",
+      "We build custom business software, automated workflows, Sage/Xero integrations, and client portals tailored around how South African organizations operate.",
     siteName: "African Creators",
     images: [
       {
-        url: "https://africancreators.co.za/og-image.png",
+        url: `${SITE_URL}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "African Creators — Custom Software, Automation & Business Systems",
+        alt: "African Creators — Custom Business Software, Workflow Automation & Systems (South Africa)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "African Creators | Custom Software, Workflow Automation & Websites",
+    title:
+      "African Creators | Business Systems, Custom Software & Workflow Automation",
     description:
-      "We build custom business software, automated workflows, and websites tailored around how your organization operates.",
-    images: ["https://africancreators.co.za/og-image.png"],
+      "Custom business software, back-office workflow automation, Sage/Xero integrations, and client portals built for growing organizations in South Africa.",
+    images: [`${SITE_URL}/og-image.png`],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -90,34 +108,17 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const organizationJsonLd = buildOrganizationJsonLd();
+
   return (
-    <html lang="en" className="dark">
+    <html lang="en-ZA" className="dark">
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${outfit.variable} ${playfair.variable} antialiased bg-background text-foreground min-h-screen flex flex-col font-sans`}
       >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "ProfessionalService",
-              name: "African Creators",
-              image: "https://africancreators.co.za/og-image.png",
-              "@id": "https://africancreators.co.za/#organization",
-              url: "https://africancreators.co.za",
-              telephone: "+27763540378",
-              email: "tiisetso@africancreators.co.za",
-              address: {
-                "@type": "PostalAddress",
-                addressCountry: "ZA",
-              },
-              areaServed: {
-                "@type": "Country",
-                name: "South Africa",
-              },
-              description:
-                "Custom business software, back-office workflow automation, and websites tailored around how organizations operate.",
-            }),
+            __html: JSON.stringify(organizationJsonLd),
           }}
         />
         <Navbar />

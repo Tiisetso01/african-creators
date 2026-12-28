@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 1080px;
+    height: 1920px;
+    background-color: #080808;
+    color: #F5F3ED;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 240px 90px 140px 90px;
+  }
+
+  body::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 14px;
+    background-color: #B88E4F;
+  }
+
+  .tag {
+    font-size: 24px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #B88E4F;
+    font-weight: 600;
+    margin-bottom: 50px;
+  }
+
+  .content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  h1.hero-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 70px;
+    line-height: 1.22;
+    font-weight: 500;
+    color: #FAF8F5;
+    margin-bottom: 24px;
+  }
+
+  h1.hero-title .gold {
+    color: #C59A58;
+    display: block;
+    margin-top: 10px;
+  }
+
+  .subtitle {
+    font-size: 32px;
+    line-height: 1.5;
+    color: #D6D2C4;
+    font-weight: 400;
+    margin-bottom: 28px;
+  }
+
+  .results-list {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .result-card {
+    padding: 24px 30px;
+    background: #0E0E10;
+    border: 1px solid #1E1D1B;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .result-diamond {
+    width: 16px;
+    height: 16px;
+    background-color: #C59A58;
+    transform: rotate(45deg);
+    flex-shrink: 0;
+    box-shadow: 0 0 10px rgba(197, 154, 88, 0.4);
+  }
+
+  .result-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .result-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #FAF8F5;
+  }
+
+  .result-desc {
+    font-size: 23px;
+    color: #AFAAA0;
+    line-height: 1.4;
+  }
+
+  .highlight-cta {
+    margin-top: 36px;
+    padding: 28px 34px;
+    background: rgba(197, 154, 88, 0.08);
+    border: 1px solid rgba(197, 154, 88, 0.35);
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cta-text {
+    font-size: 26px;
+    color: #EAE6DC;
+    line-height: 1.4;
+  }
+
+  .cta-text strong {
+    color: #C59A58;
+  }
+
+  .footer-divider {
+    width: 100%;
+    height: 1px;
+    background: #232220;
+    margin-bottom: 44px;
+  }
+
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand {
+    font-size: 26px;
+    letter-spacing: 0.16em;
+    font-weight: 600;
+    color: #C59A58;
+    text-transform: uppercase;
+  }
+
+  .domain {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    color: #C59A58;
+  }
+
+  .slide-num {
+    font-size: 22px;
+    letter-spacing: 0.15em;
+    color: #7A7568;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+  <div class="content-area">
+    <div class="tag">THE OUTCOME</div>
+    <h1 class="hero-title">
+      Build a business that scales
+      <span class="gold">without relying on one person.</span>
+    </h1>
+    <p class="subtitle">
+      What happens when you eliminate single points of operational failure:
+    </p>
+
+    <div class="results-list">
+      <div class="result-card">
+        <div class="result-diamond"></div>
+        <div class="result-info">
+          <div class="result-title">Faster Onboarding</div>
+          <div class="result-desc">New team members follow proven systems instead of shadowing memory.</div>
+        </div>
+      </div>
+
+      <div class="result-card">
+        <div class="result-diamond"></div>
+        <div class="result-info">
+          <div class="result-title">Fewer Mistakes & Lost Quotes</div>
+          <div class="result-desc">Nothing slips through the cracks or gets delayed when staff take leave.</div>
+        </div>
+      </div>
+
+      <div class="result-card">
+        <div class="result-diamond"></div>
+        <div class="result-info">
+          <div class="result-title">Better Customer Experience</div>
+          <div class="result-desc">Clients get instant responses, clear pricing, and reliable service delivery.</div>
+        </div>
+      </div>
+
+      <div class="result-card">
+        <div class="result-diamond"></div>
+        <div class="result-info">
+          <div class="result-title">True Enterprise Resilience</div>
+          <div class="result-desc">Headcount drives business expansion rather than managing administrative complexity.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-cta">
+      <div class="cta-text">
+        Book your free <strong>Efficiency Audit</strong> at <strong>africancreators.co.za</strong>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="footer-divider"></div>
+    <div class="footer">
+      <span class="brand">AFRICAN CREATORS</span>
+      <span class="slide-num">05 / 05</span>
+      <span class="domain">africancreators.co.za</span>
+    </div>
+  </div>
+</body>
+</html>
