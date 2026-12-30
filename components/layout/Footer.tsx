@@ -23,22 +23,25 @@ export function Footer() {
               <div className="font-semibold text-foreground">Navigation</div>
               <ul className="space-y-2.5 text-foreground/85">
                 <li>
-                  <Link href="/#problem" className="hover:text-primary transition-colors">
-                    The Problem
+                  <Link href="/services" className="hover:text-primary transition-colors">
+                    Services
                   </Link>
                 </li>
                 <li>
-                  <Link href="/#services" className="hover:text-primary transition-colors">
-                    What We Build
+                  <Link
+                    href="/services/sage-xero-integrations"
+                    className="hover:text-primary transition-colors"
+                  >
+                    Sage &amp; Xero Integrations
                   </Link>
                 </li>
                 <li>
-                  <Link href="/#about" className="hover:text-primary transition-colors">
+                  <Link href="/about" className="hover:text-primary transition-colors">
                     About
                   </Link>
                 </li>
                 <li>
-                  <Link href="/#contact" className="hover:text-primary transition-colors">
+                  <Link href="/contact" className="hover:text-primary transition-colors">
                     Contact
                   </Link>
                 </li>

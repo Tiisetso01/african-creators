@@ -110,18 +110,21 @@ const capabilities = [
   {
     number: "01",
     title: "Custom Business Software",
+    href: "/services/custom-business-software",
     description:
       "Internal tools, dashboards, and management systems built specifically for your team's day-to-day operations.",
   },
   {
     number: "02",
     title: "Workflow & Back-Office Automation",
+    href: "/services/workflow-automation",
     description:
       "Connecting your spreadsheets, documents, databases, and existing software so information is entered once and repetitive tasks run automatically.",
   },
   {
     number: "03",
     title: "Websites & Client Portals",
+    href: "/services/websites-client-portals",
     description:
       "Fast, clear company websites and online portals that make it simple for clients to find you, submit information, and work with your business.",
   },
@@ -356,9 +359,10 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {capabilities.map((item) => (
-              <div
+              <Link
                 key={item.number}
-                className="bg-[#111111] rounded-2xl p-8 md:p-10 border border-white/15 border-t-2 border-t-primary space-y-5"
+                href={item.href}
+                className="block bg-[#111111] rounded-2xl p-8 md:p-10 border border-white/15 border-t-2 border-t-primary hover:border-primary/50 transition-colors space-y-5"
               >
                 <span className="font-serif italic text-4xl font-bold text-primary block">
                   {item.number}
@@ -369,7 +373,7 @@ export default function Home() {
                 <p className="text-lg text-foreground/90 leading-relaxed text-pretty">
                   {item.description}
                 </p>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
