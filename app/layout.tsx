@@ -30,11 +30,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "African Creators | Business Systems, Custom Software & Workflow Automation (South Africa)",
+      "African Creators | Custom Business Software, Workflow Automation & Websites (South Africa)",
     template: "%s | African Creators — Business Systems & Software",
   },
   description:
-    "South African B2B software & workflow automation agency in Cape Town. We build custom business software, Sage & Xero integrations, WhatsApp quoting automations, and client portals.",
+    "South African B2B software and workflow automation agency in Cape Town. We build custom business software, automated workflows, Sage & Xero integrations, and client portals.",
   applicationName: "African Creators",
   category: "Business Software & Workflow Automation",
   keywords: [
@@ -42,20 +42,20 @@ export const metadata: Metadata = {
     "African Creators South Africa",
     "African Creators systems",
     "African Creators software",
-    "business workflow automation South Africa",
     "custom business software South Africa",
-    "custom software development Cape Town",
-    "back-office automation South Africa",
+    "workflow automation South Africa",
+    "back-office automation Cape Town",
     "Sage integration South Africa",
     "Xero integration South Africa",
-    "WhatsApp quoting and invoicing automation",
-    "business systems agency South Africa",
-    "client portal development South Africa",
-    "business efficiency audit South Africa",
+    "business systems South Africa",
+    "company websites and client portals",
   ],
   authors: [{ name: "African Creators", url: SITE_URL }],
   creator: "African Creators",
   publisher: "African Creators",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png" },
@@ -69,25 +69,25 @@ export const metadata: Metadata = {
     locale: "en_ZA",
     url: SITE_URL,
     title:
-      "African Creators | Business Systems, Custom Software & Workflow Automation",
+      "African Creators | Custom Business Software, Workflow Automation & Websites",
     description:
-      "We build custom business software, automated workflows, Sage/Xero integrations, and client portals tailored around how South African organizations operate.",
+      "We build custom business software, automated workflows, and websites tailored around how your organization operates.",
     siteName: "African Creators",
     images: [
       {
         url: `${SITE_URL}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "African Creators — Custom Business Software, Workflow Automation & Systems (South Africa)",
+        alt: "African Creators — Custom Software, Automation & Business Systems",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "African Creators | Business Systems, Custom Software & Workflow Automation",
+      "African Creators | Custom Business Software, Workflow Automation & Websites",
     description:
-      "Custom business software, back-office workflow automation, Sage/Xero integrations, and client portals built for growing organizations in South Africa.",
+      "We build custom business software, automated workflows, and websites tailored around how your organization operates.",
     images: [`${SITE_URL}/og-image.png`],
   },
   robots: {

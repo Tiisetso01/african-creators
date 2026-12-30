@@ -8,10 +8,9 @@ import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { name: "Services", href: "/services" },
-  { name: "Industries", href: "/#industries" },
-  { name: "About", href: "/about" },
-  { name: "Contact", href: "/contact" },
+  { name: "Problem", href: "/#problem" },
+  { name: "What We Build", href: "/#services" },
+  { name: "About", href: "/#about" },
 ];
 
 export function Navbar() {
@@ -45,7 +44,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav aria-label="Primary" className="hidden md:flex items-center gap-8">
+        <nav aria-label="Primary" className="hidden md:flex items-center gap-9">
           {navLinks.map((link) => (
             <Link
               key={link.name}
@@ -55,12 +54,12 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link href="/audit">
+          <Link href="/#contact">
             <Button
               variant="outline"
               className="ml-2 rounded-full border-primary/40 text-primary hover:bg-primary hover:text-black font-semibold text-sm px-6 min-h-10 cursor-pointer"
             >
-              Free Efficiency Audit
+              Talk to Us
             </Button>
           </Link>
         </nav>
@@ -68,9 +67,7 @@ export function Navbar() {
         {/* Mobile Toggle */}
         <button
           type="button"
-          aria-label={
-            isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"
-          }
+          aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isMobileMenuOpen}
           aria-controls="mobile-nav-menu"
           className="md:hidden z-50 text-foreground p-2"
@@ -97,12 +94,12 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link href="/audit" onClick={() => setIsMobileMenuOpen(false)}>
+          <Link href="/#contact" onClick={() => setIsMobileMenuOpen(false)}>
             <Button
               size="lg"
               className="w-full mt-2 rounded-full min-h-12 text-base font-bold"
             >
-              Free Efficiency Audit
+              Talk to Us
             </Button>
           </Link>
         </nav>
